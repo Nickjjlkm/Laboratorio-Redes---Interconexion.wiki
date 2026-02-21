@@ -17,3 +17,7 @@ Protocolos y Servicios
 -DNS: Traduce la URL disneyplus.com a la IP 1.1.1.1. [6]
 -HTTP: Entrega el contenido web solicitado por los navegadores de los clientes.[6]
 -DHCP: Asigna dinámicamente las IPs 192.168.0.x a los dispositivos domésticos.[5]
+
+
+
+![ping_a_1111](https://github.com/user-attachments/assets/35c2f3a9-a224-4e42-8cbc-7b123eaa6227)
