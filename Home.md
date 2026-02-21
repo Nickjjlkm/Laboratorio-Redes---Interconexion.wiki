@@ -7,3 +7,9 @@ En este laboratorio se diseñó y configuró una topología de red doméstica ut
 
 
 
+
+![topologia_corporate_internet_servidores](https://github.com/user-attachments/assets/7fd3ad03-1645-4903-a6e4-68cd6015750d)
+
+
+
+
