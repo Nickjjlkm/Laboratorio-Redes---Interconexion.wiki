@@ -1,4 +1,7 @@
 Desarrollo de la Solución: Elementos de Red, el sistema se basa en un modelo Cliente-Servidor, donde los dispositivos finales solicitan recursos a un nodo centralizado [4].
+<img width="673" height="355" alt="Screenshot 2026-02-21 010529" src="https://github.com/user-attachments/assets/9212ecb4-4813-4b80-943c-b9cf82284b17" />
+
+
 -Dispositivos:
 End devices: Clientes(Laptop, Smartphone,PC) que consumen servicios.
 
