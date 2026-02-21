@@ -9,3 +9,5 @@
 [5] Cisco Systems, "Understanding DHCP Basics," 2024. [En línea]. Recuperado de: https://www.cisco.com/c/en/us/support/docs/ip/dynamic-address-allocation-resolution/12714-10.html
 
 [6] Cloudflare, "What is DNS? | How DNS works," 2024. [En línea]. Recuperado de: https://www.cloudflare.com/learning/dns/what-is-dns/
+
+[7] OpenAI, “Generación de portada para README de proyecto en GitHub,” respuesta generada por ChatGPT, 20-feb-2026. [En línea]. Disponible en: https://chat.openai.com/
